@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Transformers.js (local embeddings) uses native ONNX binaries; keep them out of the bundle.
+  serverExternalPackages: ["@huggingface/transformers", "onnxruntime-node", "sharp"],
 };
 
 export default nextConfig;
