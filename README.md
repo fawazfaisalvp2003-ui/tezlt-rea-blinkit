@@ -1,3 +1,8 @@
+# Tezly (my version)
+By Fawaz. A quick-commerce demo app built with Next.js and Supabase.
+
+Run it: npm install, then npm run dev
+
 # Tezly — groceries in minutes
 
 A personal quick-commerce app (10-minute grocery delivery) with an AI shopping assistant.
